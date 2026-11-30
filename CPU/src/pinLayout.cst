@@ -1,0 +1,32 @@
+//
+// clock
+//
+IO_LOC  "clk" 4; // PIN04_SYS_CLK: 27 MHz (generates warning PR1014)
+IO_PORT "clk" IO_TYPE=LVCMOS33;
+
+//
+// buttons
+//
+IO_LOC  "rst_btn" 87; // PIN87_MODE1_KEY2
+IO_PORT "rst_btn" IO_TYPE=LVCMOS33;
+
+//
+// LEDs
+//
+IO_LOC  "led_out[0]" 15; // PIN15_SYS_LED0
+IO_PORT "led_out[0]" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+IO_LOC  "led_out[1]" 16; // PIN16_SYS_LED1
+IO_PORT "led_out[1]" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+IO_LOC  "led_out[2]" 17; // PIN17_SYS_LED2
+IO_PORT "led_out[2]" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+IO_LOC  "led_out[3]" 18; // PIN18_SYS_LED3
+IO_PORT "led_out[3]" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+IO_LOC  "led_out[4]" 19; // PIN19_SYS_LED4
+IO_PORT "led_out[4]" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+IO_LOC  "led_out[5]" 20; // PIN20_SYS_LED5
+IO_PORT "led_out[5]" IO_TYPE=LVCMOS33 PULL_MODE=UP;

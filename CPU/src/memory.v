@@ -6,9 +6,9 @@ module memory (
     output [7:0] data_out
 );
 
-    reg [7:0] mem [15:0];
+    reg [7:0] mem [0:15];
     initial begin
-        $readmemh("../src/program.hex", mem);
+        $readmemh("../src/programs/jump_program.hex", mem);
     end
 
     always @(posedge clk) begin
