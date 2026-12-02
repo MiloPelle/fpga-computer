@@ -4,9 +4,9 @@ module top (
     output [5:0] led_out
 );
 
-    wire rst = ~rst_btn;
+    wire rst = rst_btn;
     // ---- slow enable: one pulse every 0.5 s (27 MHz / 13,500,000) ----
-    localparam MAX_COUNT = 24'd13_499_999;
+    localparam MAX_COUNT = 24'd2_699_999;
 
     reg [23:0] counter;
     wire en;
@@ -19,5 +19,5 @@ module top (
     end
     assign en = (counter == MAX_COUNT);
 
-    cpu cpu (.clk(clk), .rst(rst1), .en(en), .led_out(led_out));
+    cpu cpu (.clk(clk), .rst(rst), .en(en), .led_out(led_out));
 endmodule
